@@ -1,0 +1,22 @@
+# Local data, predictions and full checkpoints
+/private/
+/runs/
+/artifacts/
+/.data-cache/
+/models-local/
+*.parquet
+*.arrow
+*.jsonl.gz
+*.safetensors
+!/weights/main.safetensors
+!/weights/single.safetensors
+*.pt
+*.sqlite*
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db

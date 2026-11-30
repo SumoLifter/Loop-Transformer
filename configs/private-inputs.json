@@ -1,0 +1,18 @@
+{
+  "train.parquet": {
+    "member": "artifacts/runs/2026-11/28-19-frozen-loop/legacy/data/train.parquet",
+    "sha256": "89278538af85519ea2864e9fe09d43c8a4d0c03137e47247079269bdc10012ba"
+  },
+  "validation.parquet": {
+    "member": "artifacts/runs/2026-11/28-19-frozen-loop/legacy/data/validation.parquet",
+    "sha256": "3f5171e4405e92e8ec53d73710c6057283369a762035c1bd9b1bfcb2a431ae69"
+  },
+  "batch-plan.json": {
+    "member": "artifacts/runs/2026-11/28-19-frozen-loop/legacy/first/batch-plan.json",
+    "sha256": "b1abb99f56aca3a32f55ba1bc86077bebdb783871bb85f124db635bf75c615d8"
+  },
+  "questions.json": {
+    "member": "experiments/2026-11/28-19-frozen-loop/questions.json",
+    "sha256": "b391e3121594bc8c31f27aa1663c22baed583937abaef36d66df13fdd051da78"
+  }
+}
