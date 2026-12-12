@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="207" viewBox="0 0 948 207" role="img" aria-labelledby="title desc">
+<title id="title">Two passes through the same 14 layers</title>
+<desc id="desc">Each plate represents a physical decoder layer. A gate scales the update after each pass. The orange path returns the updated state to layer 8 once.</desc>
+<style>
+  svg {--bg:#ffffff;--navy:#314f79;--rule:#546a83;--side:#f1f4f7;--mid:#d8e5f4;--rust:#b14921;--gate:#fdf2eb}
+  @media (prefers-color-scheme:dark) {
+    svg {--bg:#0d1117;--navy:#adcaef;--rule:#90a7c3;--side:#1c2838;--mid:#264569;--rust:#ffac83;--gate:#34251f}
+  }
+  rect {fill:var(--bg)}
+  .outer,.shared {stroke:var(--rule);stroke-linejoin:round;fill:var(--side)}
+  .shared {stroke:var(--navy);fill:var(--mid)}
+  .link,.return {fill:none;stroke:var(--rule);stroke-linecap:round}
+  .return {stroke:var(--rust)}
+  .pointer {fill:var(--rule)}
+  .accent {fill:var(--rust)}
+  .gate {fill:var(--gate);stroke:var(--rust)}
+  .gate-letter {font-family:Georgia,"Times New Roman",serif;font-style:italic;fill:var(--rust)}
+  text {text-anchor:middle;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-weight:600;fill:var(--navy)}
+</style>
+<rect width="948" height="207"/>
+<path class="outer" stroke-width="1.55" d="M150.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M137.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M124.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M111.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M98.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M85.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M72.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M467 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M454 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M441 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M428 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M415 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M402 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M389 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M376 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M363 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M350 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M337 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M324 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M311 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.55" d="M298 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M846.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M833.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M820.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M807.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M794.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M781.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.55" d="M768.5 99.77l27 -27.54v58l-27 27.54Z"/>
+<path d="M12 115H55" stroke-width="2" class="link"/>
+<path d="M61.5 115l-10 -5.4v10.8Z" class="pointer"/>
+<path d="M188.5 115H280.5" stroke-width="2" class="link"/>
+<path d="M287 115l-10 -5.4v10.8Z" class="pointer"/>
+<path d="M505 115H569.9" stroke-width="2" class="link"/>
+<path d="M576.4 115l-10 -5.4v10.8Z" class="pointer"/>
+<path d="M637 115H751" stroke-width="2" class="link"/>
+<path d="M757.5 115l-10 -5.4v10.8Z" class="pointer"/>
+<path d="M884.5 115H929.5" stroke-width="2" class="link"/>
+<path d="M936 115l-10 -5.4v10.8Z" class="pointer"/>
+<circle cx="610" cy="115" r="27" class="gate" stroke-width="2"/>
+<text x="610" y="122.48" class="gate-letter" font-size="34" font-weight="400">g</text>
+<path class="return" stroke-width="2" d="M685 115V68q0 -32 -32 -32H277q-32 0 -32 32V105"/>
+<circle class="accent" cx="685" cy="115" r="3.9"/>
+<path class="accent" d="M245 112l-5.5 -10h11Z"/>
+<text x="465" y="26" class="accent" font-size="19">Second pass</text>
+<text x="125" y="195" font-size="19">Layers 1–7</text>
+<text x="396" y="195" font-size="19">Shared layers 8–21</text>
+<text x="610" y="195" font-size="19">Residual gate</text>
+<text x="821" y="195" font-size="19">Layers 22–28</text>
+</svg>

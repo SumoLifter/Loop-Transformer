@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="213" viewBox="0 0 384 213" role="img" aria-labelledby="title desc">
+<title id="title">Math problems solved out of 1,869</title>
+<desc id="desc">Official Qwen3-0.6B solved 992. With the same trained weights, Loop solved 1,032 in one pass and 1,050 in two passes.</desc>
+<style>
+  .metric {font-family:Georgia,"Times New Roman",serif;fill:#1f2937}
+  .name,.note,.gain {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+  .name {font-weight:600;fill:#294d78}
+  .note,.total {fill:#526173}
+  .gain {fill:#a04420;font-weight:bold}
+  .rule {stroke:#ccd3dc}
+  rect {fill:#ffffff}
+  @media (prefers-color-scheme:dark) {
+    .metric {fill:#ebeff5}
+    .name {fill:#adcaef}
+    .note,.total {fill:#a6b5c6}
+    .gain {fill:#ffac83}
+    .rule {stroke:#404c5e}
+    rect {fill:#0d1117}
+  }
+</style>
+<rect width="384" height="213"/>
+<g transform="translate(0 0)">
+  <text x="3" y="28" class="name" font-size="19.5">Qwen3-0.6B</text>
+  <text x="3" y="52" class="note" font-size="16.5">Official</text>
+  <text x="238" y="42" text-anchor="end" class="metric" font-size="32">992</text>
+  <text x="245" y="41" class="metric total" font-size="20">/ 1,869</text>
+  <text x="381" y="41" text-anchor="end" class="name" font-size="17">53.08%</text>
+</g>
+<path d="M2 70H382" class="rule"/>
+<g transform="translate(0 72)">
+  <text x="3" y="28" class="name" font-size="19.5">Loop · 1 pass</text>
+  <text x="3" y="52" class="note" font-size="16.5"><tspan class="gain">+40</tspan> vs. official</text>
+  <text x="238" y="42" text-anchor="end" class="metric" font-size="32">1,032</text>
+  <text x="245" y="41" class="metric total" font-size="20">/ 1,869</text>
+  <text x="381" y="41" text-anchor="end" class="name" font-size="17">55.22%</text>
+</g>
+<path d="M2 142H382" class="rule"/>
+<g transform="translate(0 144)">
+  <text x="3" y="28" class="name" font-size="19.5">Loop · 2 passes</text>
+  <text x="3" y="52" class="note" font-size="16.5"><tspan class="gain">+18</tspan> vs. 1 pass</text>
+  <text x="238" y="42" text-anchor="end" class="metric" font-size="32">1,050</text>
+  <text x="245" y="41" class="metric total" font-size="20">/ 1,869</text>
+  <text x="381" y="41" text-anchor="end" class="name" font-size="17">56.18%</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="142" viewBox="0 0 948 142" role="img" aria-labelledby="title desc">
+<title id="title">Math problems solved out of 1,869</title>
+<desc id="desc">Official Qwen3-0.6B solved 992. With the same trained weights, Loop solved 1,032 in one pass and 1,050 in two passes.</desc>
+<style>
+  .metric {font-family:Georgia,"Times New Roman",serif;fill:#1f2937}
+  .name,.note,.gain {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+  .name {font-weight:600;fill:#294d78}
+  .note,.total {fill:#526173}
+  .gain {fill:#a04420;font-weight:bold}
+  .rule {stroke:#ccd3dc}
+  rect {fill:#ffffff}
+  @media (prefers-color-scheme:dark) {
+    .metric {fill:#ebeff5}
+    .name {fill:#adcaef}
+    .note,.total {fill:#a6b5c6}
+    .gain {fill:#ffac83}
+    .rule {stroke:#404c5e}
+    rect {fill:#0d1117}
+  }
+</style>
+<rect width="948" height="142"/>
+<g text-anchor="middle" transform="translate(158 0)">
+  <text y="23" class="name" font-size="21">Qwen3-0.6B</text>
+  <text y="83" class="metric" font-size="54">992<tspan class="total" dx="9" dy="-2" font-size="27">/ 1,869</tspan></text>
+  <text y="121" class="note" font-size="17.5">53.08%  ·  Official</text>
+</g>
+<path d="M316 9v122" class="rule"/>
+<g text-anchor="middle" transform="translate(474 0)">
+  <text y="23" class="name" font-size="21">Loop · 1 pass</text>
+  <text y="83" class="metric" font-size="54">1,032<tspan class="total" dx="9" dy="-2" font-size="27">/ 1,869</tspan></text>
+  <text y="121" class="note" font-size="17.5">55.22%  ·  <tspan class="gain">+40</tspan> vs. official</text>
+</g>
+<path d="M632 9v122" class="rule"/>
+<g text-anchor="middle" transform="translate(790 0)">
+  <text y="23" class="name" font-size="21">Loop · 2 passes</text>
+  <text y="83" class="metric" font-size="54">1,050<tspan class="total" dx="9" dy="-2" font-size="27">/ 1,869</tspan></text>
+  <text y="121" class="note" font-size="17.5">56.18%  ·  <tspan class="gain">+18</tspan> vs. 1 pass</text>
+</g>
+</svg>
