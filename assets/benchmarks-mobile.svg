@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="314" viewBox="0 0 384 314" role="img" aria-labelledby="title desc">
+<title id="title">Math benchmark breakdown across GSM8K, MATH-500, and Application</title>
+<desc id="desc">Comparison of Official Qwen3-0.6B, Loop 1 pass, and Loop 2 passes across GSM8K, MATH-500, Application, and Math Total.</desc>
+<style>
+  svg {
+    --bg:#ffffff;
+    --ink:#1f2937;
+    --ink-soft:#435263;
+    --navy:#294d78;
+    --muted:#526173;
+    --rust:#a04420;
+    --paper:#f6f4ee;
+    --paper-stroke:#e2dfd5;
+    --col-hi:#f3f7fc;
+    --rule:#ccd3dc;
+    --rule-strong:#94a7bd;
+  }
+  @media (prefers-color-scheme:dark) {
+    svg {
+      --bg:#0d1117;
+      --ink:#ebeff5;
+      --ink-soft:#bcc8d6;
+      --navy:#adcaef;
+      --muted:#95a6ba;
+      --rust:#ffac83;
+      --paper:#161f2c;
+      --paper-stroke:#2a384b;
+      --col-hi:#142131;
+      --rule:#323f50;
+      --rule-strong:#51647d;
+    }
+  }
+  .canvas {fill:var(--bg)}
+  .col-hi {fill:var(--col-hi)}
+  .total-row {fill:var(--paper);stroke:var(--paper-stroke);stroke-width:1}
+  .head,.row-name,.total-name,.sub,.gain {
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  }
+  .num,.num-best {
+    font-family:Georgia,"Times New Roman",serif;
+  }
+  .head {font-size:12.5px;font-weight:600;fill:var(--muted)}
+  .head-hi {fill:var(--navy)}
+  .row-name {font-size:14.5px;font-weight:600;fill:var(--navy)}
+  .total-name {font-size:15px;font-weight:700;fill:var(--navy)}
+  .sub {font-size:11.5px;fill:var(--muted)}
+  .num {font-size:16px;fill:var(--ink-soft)}
+  .num-best {font-size:17.5px;font-weight:700;fill:var(--ink)}
+  .gain {font-size:12px;font-weight:700;fill:var(--rust)}
+  .rule {stroke:var(--rule);stroke-width:1}
+  .rule-strong {stroke:var(--rule-strong);stroke-width:1.2}
+  .accent-bar {fill:var(--navy)}
+</style>
+
+<rect width="384" height="314" class="canvas"/>
+<rect x="278" y="6" width="102" height="222" rx="6" class="col-hi"/>
+<rect x="292" y="6" width="74" height="2" rx="1" class="accent-bar"/>
+
+<text x="8" y="28" class="head">Benchmark</text>
+<text x="184" y="28" text-anchor="end" class="head">Official</text>
+<text x="264" y="28" text-anchor="end" class="head">1 pass</text>
+<text x="372" y="28" text-anchor="end" class="head head-hi">2 passes</text>
+<path d="M4 40H380" class="rule-strong"/>
+
+<g>
+  <text x="8" y="66" class="row-name">GSM8K</text>
+  <text x="8" y="84" class="sub">1,319</text>
+  <text x="184" y="67" text-anchor="end" class="num">54.8%</text>
+  <text x="184" y="84" text-anchor="end" class="sub">723</text>
+  <text x="264" y="67" text-anchor="end" class="num">57.8%</text>
+  <text x="264" y="84" text-anchor="end" class="sub">763</text>
+  <text x="372" y="67" text-anchor="end" class="num-best">58.8%</text>
+  <text x="372" y="84" text-anchor="end" class="gain">+4.0 pp (+53)</text>
+</g>
+<path d="M4 102H380" class="rule"/>
+
+<g>
+  <text x="8" y="128" class="row-name">MATH-500</text>
+  <text x="8" y="146" class="sub">500</text>
+  <text x="184" y="129" text-anchor="end" class="num">48.4%</text>
+  <text x="184" y="146" text-anchor="end" class="sub">242</text>
+  <text x="264" y="129" text-anchor="end" class="num">48.4%</text>
+  <text x="264" y="146" text-anchor="end" class="sub">242</text>
+  <text x="372" y="129" text-anchor="end" class="num-best">48.8%</text>
+  <text x="372" y="146" text-anchor="end" class="gain">+0.4 pp (+2)</text>
+</g>
+<path d="M4 164H380" class="rule"/>
+
+<g>
+  <text x="8" y="190" class="row-name">Application</text>
+  <text x="8" y="208" class="sub">50</text>
+  <text x="184" y="191" text-anchor="end" class="num">54.0%</text>
+  <text x="184" y="208" text-anchor="end" class="sub">27</text>
+  <text x="264" y="191" text-anchor="end" class="num">54.0%</text>
+  <text x="264" y="208" text-anchor="end" class="sub">27</text>
+  <text x="372" y="191" text-anchor="end" class="num-best">60.0%</text>
+  <text x="372" y="208" text-anchor="end" class="gain">+6.0 pp (+3)</text>
+</g>
+
+<rect x="4" y="234" width="376" height="72" rx="7" class="total-row"/>
+<g>
+  <text x="12" y="264" class="total-name">Math Total</text>
+  <text x="12" y="284" class="sub">1,869</text>
+  <text x="184" y="265" text-anchor="end" class="num">53.1%</text>
+  <text x="184" y="284" text-anchor="end" class="sub">992</text>
+  <text x="264" y="265" text-anchor="end" class="num">55.2%</text>
+  <text x="264" y="284" text-anchor="end" class="sub">1,032</text>
+  <text x="372" y="266" text-anchor="end" class="num-best">56.2%</text>
+  <text x="372" y="285" text-anchor="end" class="gain">+3.1 pp (+58)</text>
+</g>
+</svg>

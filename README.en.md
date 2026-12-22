@@ -24,12 +24,10 @@ We freeze the entire official Qwen3-0.6B backbone, run its middle 14 layers twic
   <img src="assets/results.svg" width="100%" alt="Out of 1,869 math problems, official Qwen3-0.6B solved 992. Loop solved 1,032 with one pass and 1,050 with two.">
 </picture>
 
-| Benchmark | Official Qwen3-0.6B | Loop 1 pass (`K=1`) | **Loop 2 passes (`K=2`)** | **vs. Official** |
-| :--- | :---: | :---: | :---: | :---: |
-| GSM8K (1,319) | 54.8% (723) | 57.8% (763) | **58.8% (776)** | **+4.0% (+53)** |
-| MATH500 (500) | 48.4% (242) | 48.4% (242) | **48.8% (244)** | **+0.4% (+2)** |
-| Application (50) | 54.0% (27) | 54.0% (27) | **60.0% (30)** | **+6.0% (+3)** |
-| **Math Total (1,869)** | **53.1% (992)** | **55.2% (1,032)** | **56.2% (1,050)** | **+3.1% (+58)** |
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/benchmarks-mobile.svg">
+  <img src="assets/benchmarks.svg" width="100%" alt="GSM8K: 54.8% to 58.8% (+4.0 pp), MATH-500: 48.4% to 48.8% (+0.4 pp), Application: 54.0% to 60.0% (+6.0 pp), Math Total: 53.1% to 56.2% (+3.1 pp, +58 solved).">
+</picture>
 
 - **Consistent gains across every math subset**: **+58** overall vs. official Qwen3-0.6B (95% paired bootstrap CI `[+1.28, +4.87] pp`). Holding the trained weights fixed, enabling the second pass (`K=1 → K=2`) improves all three subsets for a net gain of **+18** solves.
 - **Minimal gating beats heavier tuning**: Training only 1,025 parameters (`1,050` solves) clearly outperforms a global scalar gate (`1,019`), full-parameter SFT (`845`), and joint second-pass Attention LoRA + gate tuning (`352`), preserving the pretrained backbone representations.
