@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="232" viewBox="0 0 948 232" role="img" aria-labelledby="title desc">
+<title id="title">Loop Transformer 控制变量消融（1,819 道数学题）</title>
+<desc id="desc">三组控制变量消融：调整为第一遍小幅更新净增 +96 题（1,012 升至 1,108）；逐位置动态门控相比固定均值净增 +91 题（1,017 升至 1,108）；同轮续训后单门 1,025 参优于双门 2,050 参（1,131 vs 1,124）。</desc>
+<style>
+  svg {
+    --bg:#ffffff;
+    --ink:#1f2937;
+    --ink-soft:#435263;
+    --navy:#294d78;
+    --muted:#526173;
+    --rust:#a04420;
+    --rust-bg:#fdf2eb;
+    --rust-stroke:#e9c7b6;
+    --col-hi:#f3f7fc;
+    --rule:#ccd3dc;
+    --rule-strong:#94a7bd;
+  }
+  @media (prefers-color-scheme: dark) {
+    svg {
+      --bg:#0d1117;
+      --ink:#ebeff5;
+      --ink-soft:#bcc8d6;
+      --navy:#adcaef;
+      --muted:#95a6ba;
+      --rust:#ffac83;
+      --rust-bg:#34251f;
+      --rust-stroke:#5e3e31;
+      --col-hi:#142131;
+      --rule:#323f50;
+      --rule-strong:#51647d;
+    }
+  }
+  .sans {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",Arial,sans-serif}
+  .serif {font-family:Georgia,"Times New Roman",serif;font-variant-numeric:tabular-nums}
+</style>
+
+<rect x="0" y="0" width="948" height="232" fill="var(--bg)"/>
+<rect x="526" y="6" width="248" height="218" rx="6" fill="var(--col-hi)"/>
+<rect x="546" y="6" width="208" height="2.5" rx="1" fill="var(--navy)"/>
+
+<text x="20" y="30" class="sans" fill="var(--muted)" font-size="15" font-weight="600">消融维度</text>
+<text x="488" y="30" text-anchor="end" class="sans" fill="var(--muted)" font-size="15" font-weight="600">对照设置</text>
+<text x="748" y="30" text-anchor="end" class="sans" fill="var(--navy)" font-size="15" font-weight="600">采用设计</text>
+<text x="928" y="30" text-anchor="end" class="sans" fill="var(--muted)" font-size="15" font-weight="600">净提升（/1,819）</text>
+
+<path d="M6 42H942" stroke="var(--rule-strong)" stroke-width="1.25"/>
+<path d="M6 104H942" stroke="var(--rule)"/>
+<path d="M6 166H942" stroke="var(--rule)"/>
+
+<!-- Row 1 -->
+<text x="20" y="70" class="sans" fill="var(--navy)" font-size="17" font-weight="600">两遍写入顺序</text>
+<text x="20" y="89" class="sans" fill="var(--muted)" font-size="12.5">14 层循环 · 同数据对照</text>
+<text x="488" y="70" text-anchor="end" class="serif" fill="var(--ink-soft)" font-size="22">1,012</text>
+<text x="488" y="89" text-anchor="end" class="sans" fill="var(--muted)" font-size="12.5">先多后少（772 + 240）</text>
+<text x="748" y="70" text-anchor="end" class="serif" fill="var(--ink)" font-size="23" font-weight="700">1,108</text>
+<text x="748" y="89" text-anchor="end" class="sans" fill="var(--navy)" font-size="12.5" font-weight="600">先少后多（847 + 261）</text>
+<rect x="814" y="59" width="114" height="28" rx="14" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="871" y="78" text-anchor="middle" class="sans" fill="var(--rust)" font-size="14.5" font-weight="700">+96 题</text>
+
+<!-- Row 2 -->
+<text x="20" y="132" class="sans" fill="var(--navy)" font-size="17" font-weight="600">门控逐位置动态性</text>
+<text x="20" y="151" class="sans" fill="var(--muted)" font-size="12.5">14 层循环 · 同权重替换</text>
+<text x="488" y="132" text-anchor="end" class="serif" fill="var(--ink-soft)" font-size="22">1,017</text>
+<text x="488" y="151" text-anchor="end" class="sans" fill="var(--muted)" font-size="12.5">固定均值 3.74%（781 + 236）</text>
+<text x="748" y="132" text-anchor="end" class="serif" fill="var(--ink)" font-size="23" font-weight="700">1,108</text>
+<text x="748" y="151" text-anchor="end" class="sans" fill="var(--navy)" font-size="12.5" font-weight="600">逐位置动态门控（847 + 261）</text>
+<rect x="814" y="121" width="114" height="28" rx="14" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="871" y="140" text-anchor="middle" class="sans" fill="var(--rust)" font-size="14.5" font-weight="700">+91 题</text>
+
+<!-- Row 3 -->
+<text x="20" y="194" class="sans" fill="var(--navy)" font-size="17" font-weight="600">第二遍是否训练</text>
+<text x="20" y="213" class="sans" fill="var(--muted)" font-size="12.5">12 层循环 · 同轮配对续训</text>
+<text x="488" y="194" text-anchor="end" class="serif" fill="var(--ink-soft)" font-size="22">1,124</text>
+<text x="488" y="213" text-anchor="end" class="sans" fill="var(--muted)" font-size="12.5">双门 · 2,050 参数</text>
+<text x="748" y="194" text-anchor="end" class="serif" fill="var(--ink)" font-size="23" font-weight="700">1,131</text>
+<text x="748" y="213" text-anchor="end" class="sans" fill="var(--navy)" font-size="12.5" font-weight="600">单门 · 1,025 参数</text>
+<rect x="814" y="183" width="114" height="28" rx="14" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="871" y="202" text-anchor="middle" class="sans" fill="var(--rust)" font-size="14.5" font-weight="700">+7 · 更简</text>
+</svg>

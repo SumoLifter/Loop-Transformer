@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="278" viewBox="0 0 384 278" role="img" aria-labelledby="title desc">
+<title id="title">Loop Transformer controlled ablations across 1,819 math problems</title>
+<desc id="desc">Update order small-first adds +96 (1,012 to 1,108); per-token gate vs fixed adds +91 (1,017 to 1,108); single 1,025-parameter gate beats dual 2,050-parameter gates after continuation (1,131 vs 1,124).</desc>
+<style>
+  svg {
+    --bg:#ffffff;
+    --ink:#1f2937;
+    --navy:#294d78;
+    --muted:#526173;
+    --rust:#a04420;
+    --rust-bg:#fdf2eb;
+    --rust-stroke:#e9c7b6;
+    --rule:#ccd3dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    svg {
+      --bg:#0d1117;
+      --ink:#ebeff5;
+      --navy:#adcaef;
+      --muted:#95a6ba;
+      --rust:#ffac83;
+      --rust-bg:#34251f;
+      --rust-stroke:#5e3e31;
+      --rule:#323f50;
+    }
+  }
+  .sans {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+  .serif {font-family:Georgia,"Times New Roman",serif;font-variant-numeric:tabular-nums}
+</style>
+
+<rect x="0" y="0" width="384" height="278" fill="var(--bg)"/>
+<path d="M6 18H26" stroke="var(--rust)" stroke-width="2.2"/>
+<text x="34" y="23" class="sans" fill="var(--navy)" font-size="13" font-weight="600" letter-spacing="0.8">CONTROLLED ABLATIONS · /1,819</text>
+<path d="M6 36H378" stroke="var(--rule)"/>
+
+<text x="8" y="64" class="sans" fill="var(--navy)" font-size="15.5" font-weight="600">Update Order</text>
+<text x="8" y="83" class="sans" fill="var(--muted)" font-size="12.5">Large → Small first</text>
+<text x="276" y="76" text-anchor="end" class="serif" fill="var(--ink)" font-size="18.5"><tspan fill="var(--muted)" font-size="15.5">1,012 → </tspan>1,108</text>
+<rect x="290" y="57" width="86" height="26" rx="13" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="333" y="75" text-anchor="middle" class="sans" fill="var(--rust)" font-size="13.5" font-weight="700">+96</text>
+
+<path d="M6 108H378" stroke="var(--rule)"/>
+
+<text x="8" y="138" class="sans" fill="var(--navy)" font-size="15.5" font-weight="600">Token Adaptivity</text>
+<text x="8" y="157" class="sans" fill="var(--muted)" font-size="12.5">Fixed 3.74% → Per-token</text>
+<text x="276" y="150" text-anchor="end" class="serif" fill="var(--ink)" font-size="18.5"><tspan fill="var(--muted)" font-size="15.5">1,017 → </tspan>1,108</text>
+<rect x="290" y="131" width="86" height="26" rx="13" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="333" y="149" text-anchor="middle" class="sans" fill="var(--rust)" font-size="13.5" font-weight="700">+91</text>
+
+<path d="M6 182H378" stroke="var(--rule)"/>
+
+<text x="8" y="212" class="sans" fill="var(--navy)" font-size="15.5" font-weight="600">Single vs. Dual Gate</text>
+<text x="8" y="231" class="sans" fill="var(--muted)" font-size="12.5">2,050 → 1,025 params</text>
+<text x="276" y="224" text-anchor="end" class="serif" fill="var(--ink)" font-size="18.5"><tspan fill="var(--muted)" font-size="15.5">1,124 → </tspan>1,131</text>
+<rect x="290" y="205" width="86" height="26" rx="13" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="333" y="223" text-anchor="middle" class="sans" fill="var(--rust)" font-size="13.5" font-weight="700">+7 · Simpler</text>
+
+<text x="8" y="264" class="sans" fill="var(--muted)" font-size="11.5">Matched checkpoints across GSM8K (1,319) + MATH-500 (500).</text>
+</svg>

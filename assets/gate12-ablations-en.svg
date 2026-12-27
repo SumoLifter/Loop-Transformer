@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="232" viewBox="0 0 948 232" role="img" aria-labelledby="title desc">
+<title id="title">Loop Transformer controlled ablations across 1,819 math problems</title>
+<desc id="desc">Three matched ablations: reversing update order to small-first adds +96 solved (1,012 to 1,108); per-token gating vs fixed 3.74% adds +91 (1,017 to 1,108); a single 1,025-parameter gate outperforms dual 2,050-parameter gates after continuation (1,131 vs 1,124).</desc>
+<style>
+  svg {
+    --bg:#ffffff;
+    --ink:#1f2937;
+    --ink-soft:#435263;
+    --navy:#294d78;
+    --muted:#526173;
+    --rust:#a04420;
+    --rust-bg:#fdf2eb;
+    --rust-stroke:#e9c7b6;
+    --col-hi:#f3f7fc;
+    --rule:#ccd3dc;
+    --rule-strong:#94a7bd;
+  }
+  @media (prefers-color-scheme: dark) {
+    svg {
+      --bg:#0d1117;
+      --ink:#ebeff5;
+      --ink-soft:#bcc8d6;
+      --navy:#adcaef;
+      --muted:#95a6ba;
+      --rust:#ffac83;
+      --rust-bg:#34251f;
+      --rust-stroke:#5e3e31;
+      --col-hi:#142131;
+      --rule:#323f50;
+      --rule-strong:#51647d;
+    }
+  }
+  .sans {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+  .serif {font-family:Georgia,"Times New Roman",serif;font-variant-numeric:tabular-nums}
+</style>
+
+<rect x="0" y="0" width="948" height="232" fill="var(--bg)"/>
+<rect x="526" y="6" width="248" height="218" rx="6" fill="var(--col-hi)"/>
+<rect x="546" y="6" width="208" height="2.5" rx="1" fill="var(--navy)"/>
+
+<text x="20" y="30" class="sans" fill="var(--muted)" font-size="15" font-weight="600">Design Ablation</text>
+<text x="488" y="30" text-anchor="end" class="sans" fill="var(--muted)" font-size="15" font-weight="600">Control</text>
+<text x="748" y="30" text-anchor="end" class="sans" fill="var(--navy)" font-size="15" font-weight="600">Chosen Design</text>
+<text x="928" y="30" text-anchor="end" class="sans" fill="var(--muted)" font-size="15" font-weight="600">Gain (/1,819)</text>
+
+<path d="M6 42H942" stroke="var(--rule-strong)" stroke-width="1.25"/>
+<path d="M6 104H942" stroke="var(--rule)"/>
+<path d="M6 166H942" stroke="var(--rule)"/>
+
+<text x="20" y="70" class="sans" fill="var(--navy)" font-size="17" font-weight="600">Update Order</text>
+<text x="20" y="89" class="sans" fill="var(--muted)" font-size="12.5">14-layer loop · matched data</text>
+<text x="488" y="70" text-anchor="end" class="serif" fill="var(--ink-soft)" font-size="22">1,012</text>
+<text x="488" y="89" text-anchor="end" class="sans" fill="var(--muted)" font-size="12.5">Large first (772 + 240)</text>
+<text x="748" y="70" text-anchor="end" class="serif" fill="var(--ink)" font-size="23" font-weight="700">1,108</text>
+<text x="748" y="89" text-anchor="end" class="sans" fill="var(--navy)" font-size="12.5" font-weight="600">Small first (847 + 261)</text>
+<rect x="814" y="59" width="114" height="28" rx="14" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="871" y="78" text-anchor="middle" class="sans" fill="var(--rust)" font-size="14.5" font-weight="700">+96 solved</text>
+
+<text x="20" y="132" class="sans" fill="var(--navy)" font-size="17" font-weight="600">Token Adaptivity</text>
+<text x="20" y="151" class="sans" fill="var(--muted)" font-size="12.5">14-layer loop · same weights</text>
+<text x="488" y="132" text-anchor="end" class="serif" fill="var(--ink-soft)" font-size="22">1,017</text>
+<text x="488" y="151" text-anchor="end" class="sans" fill="var(--muted)" font-size="12.5">Fixed 3.74% (781 + 236)</text>
+<text x="748" y="132" text-anchor="end" class="serif" fill="var(--ink)" font-size="23" font-weight="700">1,108</text>
+<text x="748" y="151" text-anchor="end" class="sans" fill="var(--navy)" font-size="12.5" font-weight="600">Per-token gate (847 + 261)</text>
+<rect x="814" y="121" width="114" height="28" rx="14" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="871" y="140" text-anchor="middle" class="sans" fill="var(--rust)" font-size="14.5" font-weight="700">+91 solved</text>
+
+<text x="20" y="194" class="sans" fill="var(--navy)" font-size="17" font-weight="600">Second Pass Gate</text>
+<text x="20" y="213" class="sans" fill="var(--muted)" font-size="12.5">12-layer matched continuation</text>
+<text x="488" y="194" text-anchor="end" class="serif" fill="var(--ink-soft)" font-size="22">1,124</text>
+<text x="488" y="213" text-anchor="end" class="sans" fill="var(--muted)" font-size="12.5">Dual · 2,050 params</text>
+<text x="748" y="194" text-anchor="end" class="serif" fill="var(--ink)" font-size="23" font-weight="700">1,131</text>
+<text x="748" y="213" text-anchor="end" class="sans" fill="var(--navy)" font-size="12.5" font-weight="600">Single · 1,025 params</text>
+<rect x="814" y="183" width="114" height="28" rx="14" fill="var(--rust-bg)" stroke="var(--rust-stroke)"/>
+<text x="871" y="202" text-anchor="middle" class="sans" fill="var(--rust)" font-size="14.5" font-weight="700">+7 · Simpler</text>
+</svg>
