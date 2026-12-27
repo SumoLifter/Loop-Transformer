@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276" role="img" aria-labelledby="title"><title id="title">第 9 至 20 层的权重只存一份，前后用两次。</title>
+<style>
+svg {--paper:#f6f4ee;--ink:#222b35;--blue:#314f79;--rust:#b14921;--muted:#526173;--line:#c5c3b9;--gate:#fdf2eb;--side:#f1f4f7;--mid:#d8e5f4;--rule:#546a83;--ice:#faf9f4}
+@media (prefers-color-scheme:dark){svg {--paper:#161f2c;--ink:#f6f4ee;--blue:#a7c5e9;--rust:#ff9a6e;--muted:#b4c1d1;--line:#415165;--gate:#34251f;--side:#1c2838;--mid:#264569;--rule:#90a7c3;--ice:#1c2939}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+.serif,.math{font-family:Georgia,"Times New Roman","Songti SC","SimSun",serif}
+.math{font-style:italic}
+.outer,.shared {stroke:var(--rule);stroke-linejoin:round;fill:var(--side)}
+.shared {stroke:var(--blue);fill:var(--mid)}
+</style>
+<rect width="960" height="276" rx="8" fill="var(--paper)"/>
+<g transform="translate(84 129) scale(0.84)">
+<path class="outer" stroke-width="1.726" d="M32.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M19.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M6.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-7.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-20.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-33.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-46.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-59.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+</g>
+<g transform="translate(279 129) scale(0.84)">
+<path class="shared" stroke-width="1.726" d="M58.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M45.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M32.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M19.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M6.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-7.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-20.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-33.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-46.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-59.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-72.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-85.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+</g>
+<g transform="translate(568 129) scale(0.84)">
+<path class="shared" stroke-width="1.726" d="M58.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M45.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M32.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M19.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M6.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-7.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-20.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-33.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-46.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-59.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-72.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="1.726" d="M-85.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+</g>
+<g transform="translate(877 129) scale(0.84)">
+<path class="outer" stroke-width="1.726" d="M32.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M19.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M6.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-7.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-20.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-33.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-46.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="1.726" d="M-59.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+</g>
+<circle cx="421" cy="129" r="27" fill="var(--gate)" stroke="var(--rust)" stroke-width="1.8"/>
+<text x="420" y="137.64" text-anchor="middle" font-size="31.86" font-weight="400" fill="var(--rust)" class="math" >g₁</text>
+<circle cx="719" cy="129" r="27" fill="var(--gate)" stroke="var(--rust)" stroke-width="1.8"/>
+<text x="718" y="137.64" text-anchor="middle" font-size="31.86" font-weight="400" fill="var(--rust)" class="math" >g₂</text>
+<path d="M144 129 H188" fill="none" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M194 129l-6 -3.0v6Z" fill="var(--blue)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M363 129 H380" fill="none" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M386 129l-6 -3.0v6Z" fill="var(--rust)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M456 129 H478" fill="none" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M484 129l-6 -3.0v6Z" fill="var(--rust)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M652 129 H678" fill="none" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M684 129l-6 -3.0v6Z" fill="var(--rust)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M754 129 H810" fill="none" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M816 129l-6 -3.0v6Z" fill="var(--rust)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M279 52v-9q0 -10 10 -10H558q10 0 10 10v9" fill="none" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" />
+<circle cx="279" cy="52" r="2.6" fill="var(--blue)" stroke="var(--blue)" stroke-width="1.6"/>
+<circle cx="568" cy="52" r="2.6" fill="var(--blue)" stroke="var(--blue)" stroke-width="1.6"/>
+<text x="423" y="23" text-anchor="middle" font-size="16" font-weight="600" fill="var(--blue)" class="" >两遍共用同一份权重</text>
+<text x="84" y="77" text-anchor="middle" font-size="19" font-weight="650" fill="var(--blue)" class="" >前 8 层</text>
+<text x="84" y="199" text-anchor="middle" font-size="17" font-weight="550" fill="var(--blue)" class="" >第 1–8 层</text>
+<text x="279" y="77" text-anchor="middle" font-size="19" font-weight="650" fill="var(--blue)" class="" >第一遍</text>
+<text x="279" y="199" text-anchor="middle" font-size="17" font-weight="550" fill="var(--blue)" class="" >第 9–20 层</text>
+<text x="568" y="77" text-anchor="middle" font-size="19" font-weight="650" fill="var(--blue)" class="" >第二遍</text>
+<text x="568" y="199" text-anchor="middle" font-size="17" font-weight="550" fill="var(--blue)" class="" >第 9–20 层</text>
+<text x="877" y="77" text-anchor="middle" font-size="19" font-weight="650" fill="var(--blue)" class="" >后 8 层</text>
+<text x="877" y="199" text-anchor="middle" font-size="17" font-weight="550" fill="var(--blue)" class="" >第 21–28 层</text>
+<text x="421" y="77" text-anchor="middle" font-size="17" font-weight="650" fill="var(--rust)" class="" >按位置决定</text>
+<text x="421" y="199" text-anchor="middle" font-size="17" font-weight="650" fill="var(--rust)" class="" >平均 3.71%</text>
+<text x="719" y="77" text-anchor="middle" font-size="17" font-weight="650" fill="var(--rust)" class="" >固定比例</text>
+<text x="719" y="199" text-anchor="middle" font-size="17" font-weight="650" fill="var(--rust)" class="" >95.26%</text>
+<path d="M26 221H934" fill="none" stroke="var(--line)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<text x="480" y="255" text-anchor="middle" font-size="18" font-weight="550" fill="var(--ink)" class="" >8 + 12 + 12 + 8 = 40 次层计算，模型只保存 28 层权重</text>
+</svg>

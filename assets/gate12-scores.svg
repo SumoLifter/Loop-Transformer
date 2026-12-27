@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="227" viewBox="0 0 948 227" role="img" aria-labelledby="title"><title id="title">GSM8K 54.81% → 66.41% · MATH-500 48.40% → 52.00% · 171 more solved</title>
+<style>
+  svg {
+    --bg:#ffffff;
+    --ink:#1f2937;
+    --ink-soft:#435263;
+    --navy:#294d78;
+    --muted:#526173;
+    --rust:#a04420;
+    --rust-bg:#fdf2eb;
+    --rust-stroke:#e9c7b6;
+    --paper:#f6f4ee;
+    --paper-stroke:#e2dfd5;
+    --col-hi:#f3f7fc;
+    --rule:#ccd3dc;
+    --rule-strong:#94a7bd;
+  }
+  @media (prefers-color-scheme:dark) {
+    svg {
+      --bg:#0d1117;
+      --ink:#ebeff5;
+      --ink-soft:#bcc8d6;
+      --navy:#adcaef;
+      --muted:#95a6ba;
+      --rust:#ffac83;
+      --rust-bg:#34251f;
+      --rust-stroke:#5e3e31;
+      --paper:#161f2c;
+      --paper-stroke:#2a384b;
+      --col-hi:#142131;
+      --rule:#323f50;
+      --rule-strong:#51647d;
+    }
+  }
+  .canvas {fill:var(--bg)}
+  .col-hi {fill:var(--col-hi)}
+  .total-row {fill:var(--paper);stroke:var(--paper-stroke);stroke-width:1}
+  .pill {fill:var(--rust-bg);stroke:var(--rust-stroke);stroke-width:1}
+  .head,.row-name,.total-name,.sub,.sub-best,.gain,.delta-n,.delta-n-total {
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  }
+  .num,.num-best,.num-total {
+    font-family:Georgia,"Times New Roman",serif;
+  }
+  .head {font-size:14.5px;font-weight:600;fill:var(--muted)}
+  .head-hi {fill:var(--navy)}
+  .row-name {font-size:16.5px;font-weight:600;fill:var(--navy)}
+  .total-name {font-size:17.5px;font-weight:700;fill:var(--navy)}
+  .sub {font-size:12.5px;fill:var(--muted)}
+  .sub-best {font-size:12.5px;font-weight:600;fill:var(--navy)}
+  .num {font-size:20px;fill:var(--ink-soft)}
+  .num-best {font-size:21.5px;font-weight:700;fill:var(--ink)}
+  .num-total {font-size:22.5px;font-weight:700;fill:var(--ink)}
+  .gain {font-size:13.5px;font-weight:700;fill:var(--rust)}
+  .delta-n {font-size:14.5px;font-weight:600;fill:var(--rust)}
+  .delta-n-total {font-size:15.5px;font-weight:700;fill:var(--rust)}
+  .rule {stroke:var(--rule);stroke-width:1}
+  .rule-strong {stroke:var(--rule-strong);stroke-width:1.25}
+  .accent-bar {fill:var(--navy)}
+</style>
+<rect x="0" y="0" width="948" height="227" rx="0" class="canvas"/>
+<rect x="464" y="5" width="205" height="145" rx="6" class="col-hi"/>
+<rect x="481" y="5" width="171" height="2.5" rx="1" class="accent-bar"/>
+<text x="23" y="30" class="head" text-anchor="start" style="font-size:16px">Benchmark</text>
+<text x="387" y="30" class="head" text-anchor="end" style="font-size:16px">Qwen3-0.6B</text>
+<text x="640" y="30" class="head head-hi" text-anchor="end" style="font-size:16px">Loop · 2 passes</text>
+<text x="920" y="30" class="head" text-anchor="end" style="font-size:16px">vs. Official</text>
+<path d="M6 42H942" class="rule-strong"/>
+<path d="M6 98H942" class="rule"/>
+<rect x="7" y="158" width="934" height="64" rx="7" class="total-row"/>
+<text x="23" y="68" class="row-name" text-anchor="start" style="font-size:18px">GSM8K</text>
+<text x="23" y="86" class="sub" text-anchor="start" style="font-size:13px">1,319 problems</text>
+<text x="387" y="68" class="num" text-anchor="end" style="font-size:23px">54.81%</text>
+<text x="387" y="86" class="sub" text-anchor="end" style="font-size:13px">723</text>
+<text x="640" y="68" class="num-best" text-anchor="end" style="font-size:25px">66.41%</text>
+<text x="640" y="86" class="sub-best" text-anchor="end" style="font-size:13px">876</text>
+<rect x="732" y="57" width="107" height="28" rx="14" class="pill"/>
+<text x="785.5" y="76" class="gain" text-anchor="middle" style="font-size:14.5px">+11.60 pp</text>
+<text x="920" y="76" class="delta-n" text-anchor="end" style="font-size:17px">+153</text>
+<text x="23" y="124" class="row-name" text-anchor="start" style="font-size:18px">MATH-500</text>
+<text x="23" y="142" class="sub" text-anchor="start" style="font-size:13px">500 problems</text>
+<text x="387" y="124" class="num" text-anchor="end" style="font-size:23px">48.40%</text>
+<text x="387" y="142" class="sub" text-anchor="end" style="font-size:13px">242</text>
+<text x="640" y="124" class="num-best" text-anchor="end" style="font-size:25px">52.00%</text>
+<text x="640" y="142" class="sub-best" text-anchor="end" style="font-size:13px">260</text>
+<rect x="732" y="113" width="107" height="28" rx="14" class="pill"/>
+<text x="785.5" y="132" class="gain" text-anchor="middle" style="font-size:14.5px">+3.60 pp</text>
+<text x="920" y="132" class="delta-n" text-anchor="end" style="font-size:17px">+18</text>
+<text x="23" y="185" class="total-name" text-anchor="start" style="font-size:18px">Math Total</text>
+<text x="23" y="203" class="sub" text-anchor="start" style="font-size:13px">1,819 problems</text>
+<text x="387" y="185" class="num" text-anchor="end" style="font-size:23px">53.05%</text>
+<text x="387" y="203" class="sub" text-anchor="end" style="font-size:13px">965</text>
+<text x="640" y="185" class="num-total" text-anchor="end" style="font-size:25px">62.45%</text>
+<text x="640" y="203" class="sub-best" text-anchor="end" style="font-size:13px">1,136</text>
+<rect x="732" y="174" width="107" height="28" rx="14" class="pill"/>
+<text x="785.5" y="193" class="gain" text-anchor="middle" style="font-size:14.5px">+9.40 pp</text>
+<text x="920" y="193" class="delta-n-total" text-anchor="end" style="font-size:17px">+171</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="453" viewBox="0 0 400 453" role="img" aria-labelledby="title"><title id="title">权重只存一份，两遍各自保存历史。</title>
+<style>
+svg {--paper:#f6f4ee;--ink:#222b35;--blue:#314f79;--rust:#b14921;--muted:#526173;--line:#c5c3b9;--gate:#fdf2eb;--side:#f1f4f7;--mid:#d8e5f4;--rule:#546a83;--ice:#faf9f4}
+@media (prefers-color-scheme:dark){svg {--paper:#161f2c;--ink:#f6f4ee;--blue:#a7c5e9;--rust:#ff9a6e;--muted:#b4c1d1;--line:#415165;--gate:#34251f;--side:#1c2838;--mid:#264569;--rule:#90a7c3;--ice:#1c2939}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+.serif,.math{font-family:Georgia,"Times New Roman","Songti SC","SimSun",serif}
+.math{font-style:italic}
+.outer,.shared {stroke:var(--rule);stroke-linejoin:round;fill:var(--side)}
+.shared {stroke:var(--blue);fill:var(--mid)}
+</style>
+<rect width="400" height="453" rx="8" fill="var(--paper)"/>
+<text x="24" y="31" text-anchor="start" font-size="18" font-weight="550" fill="var(--rust)" class="serif" >01</text>
+<text x="60" y="31" text-anchor="start" font-size="16.5" font-weight="650" fill="var(--blue)" class="" >启动时加载</text>
+<text x="24" y="157" text-anchor="start" font-size="18" font-weight="550" fill="var(--rust)" class="serif" >02</text>
+<text x="60" y="157" text-anchor="start" font-size="16.5" font-weight="650" fill="var(--blue)" class="" >逐个生成</text>
+<text x="24" y="290" text-anchor="start" font-size="18" font-weight="550" fill="var(--rust)" class="serif" >03</text>
+<text x="60" y="290" text-anchor="start" font-size="16.5" font-weight="650" fill="var(--blue)" class="" >保存上文 · 以第 9 层为例</text>
+<g transform="translate(68 75) scale(0.43)">
+<path class="outer" stroke-width="2.650" d="M32.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="2.650" d="M19.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="2.650" d="M6.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="2.650" d="M-7.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="2.650" d="M-20.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="2.650" d="M-33.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="2.650" d="M-46.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="outer" stroke-width="2.650" d="M-59.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+</g>
+<text x="155" y="80" text-anchor="middle" font-size="25" font-weight="500" fill="var(--ink)" class="serif" >+</text>
+<circle cx="205" cy="75" r="18" fill="var(--gate)" stroke="var(--rust)" stroke-width="1.8"/>
+<text x="204" y="80.76" text-anchor="middle" font-size="21.24" font-weight="400" fill="var(--rust)" class="math" >g</text>
+<text x="288" y="79" text-anchor="middle" font-size="16" font-weight="600" fill="var(--rust)" class="" >4,308 字节</text>
+<text x="76" y="111" text-anchor="middle" font-size="15" font-weight="600" fill="var(--blue)" class="serif" >Qwen3-0.6B</text>
+<text x="269" y="111" text-anchor="middle" font-size="14" font-weight="600" fill="var(--rust)" class="" >首门权重</text>
+<path d="M18 129H382" fill="none" stroke="var(--line)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M18 259H382" fill="none" stroke="var(--line)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<text x="61" y="202" text-anchor="middle" font-size="15" font-weight="500" fill="var(--ink)" class="" >读入问题</text>
+<path d="M101 197 H123" fill="none" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M130 197l-7 -3.5v7Z" fill="var(--blue)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<text x="199" y="202" text-anchor="middle" font-size="15" font-weight="650" fill="var(--blue)" class="" >40 次层计算</text>
+<path d="M265 197 H287" fill="none" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M294 197l-7 -3.5v7Z" fill="var(--blue)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<text x="342" y="202" text-anchor="middle" font-size="15" font-weight="500" fill="var(--ink)" class="" >新词元</text>
+<text x="200" y="237" text-anchor="middle" font-size="14" font-weight="500" fill="var(--muted)" class="" >继续使用这套模型，直到回答结束</text>
+<text x="26" y="329" text-anchor="start" font-size="14.5" font-weight="600" fill="var(--blue)" class="" >第一遍的记录</text>
+<path d="M182 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M198 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M214 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M230 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M246 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M262 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M278 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M294 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M310 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M326 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M342 315h13v16h-13Z" fill="var(--mid)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<text x="26" y="368" text-anchor="start" font-size="14.5" font-weight="600" fill="var(--rust)" class="" >第二遍的记录</text>
+<path d="M182 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M198 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M214 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M230 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M246 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M262 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M278 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M294 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M310 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M326 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M342 354h13v16h-13Z" fill="var(--gate)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1" />
+<path d="M18 391H382" fill="none" stroke="var(--line)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<text x="200" y="427" text-anchor="middle" font-size="16" font-weight="650" fill="var(--blue)" class="" >两遍共用权重，各自保存记录</text>
+</svg>

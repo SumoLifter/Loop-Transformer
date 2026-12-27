@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="233" viewBox="0 0 384 233" role="img" aria-labelledby="title"><title id="title">GSM8K 54.81% → 66.41% · MATH-500 48.40% → 52.00% · 171 more solved</title>
+<style>
+  svg {
+    --bg:#ffffff;
+    --ink:#1f2937;
+    --ink-soft:#435263;
+    --navy:#294d78;
+    --muted:#526173;
+    --rust:#a04420;
+    --paper:#f6f4ee;
+    --paper-stroke:#e2dfd5;
+    --col-hi:#f3f7fc;
+    --rule:#ccd3dc;
+    --rule-strong:#94a7bd;
+  }
+  @media (prefers-color-scheme:dark) {
+    svg {
+      --bg:#0d1117;
+      --ink:#ebeff5;
+      --ink-soft:#bcc8d6;
+      --navy:#adcaef;
+      --muted:#95a6ba;
+      --rust:#ffac83;
+      --paper:#161f2c;
+      --paper-stroke:#2a384b;
+      --col-hi:#142131;
+      --rule:#323f50;
+      --rule-strong:#51647d;
+    }
+  }
+  .canvas {fill:var(--bg)}
+  .col-hi {fill:var(--col-hi)}
+  .total-row {fill:var(--paper);stroke:var(--paper-stroke);stroke-width:1}
+  .head,.row-name,.total-name,.sub,.gain {
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  }
+  .num,.num-best {
+    font-family:Georgia,"Times New Roman",serif;
+  }
+  .head {font-size:12.5px;font-weight:600;fill:var(--muted)}
+  .head-hi {fill:var(--navy)}
+  .row-name {font-size:14.5px;font-weight:600;fill:var(--navy)}
+  .total-name {font-size:15px;font-weight:700;fill:var(--navy)}
+  .sub {font-size:11.5px;fill:var(--muted)}
+  .num {font-size:16px;fill:var(--ink-soft)}
+  .num-best {font-size:17.5px;font-weight:700;fill:var(--ink)}
+  .gain {font-size:12px;font-weight:700;fill:var(--rust)}
+  .rule {stroke:var(--rule);stroke-width:1}
+  .rule-strong {stroke:var(--rule-strong);stroke-width:1.2}
+  .accent-bar {fill:var(--navy)}
+</style>
+<rect x="0" y="0" width="384" height="233" rx="0" class="canvas"/>
+<rect x="193" y="5" width="90" height="157" rx="6" class="col-hi"/>
+<rect x="202" y="5" width="73" height="2" rx="1" class="accent-bar"/>
+<text x="10" y="29" class="head" text-anchor="start">Benchmark</text>
+<text x="180" y="29" class="head" text-anchor="end">Official</text>
+<text x="273" y="29" class="head head-hi" text-anchor="end">Loop</text>
+<text x="374" y="29" class="head" text-anchor="end">Gain</text>
+<path d="M6 40H378" class="rule-strong"/>
+<path d="M6 100H378" class="rule"/>
+<rect x="4" y="165" width="376" height="64" rx="6" class="total-row"/>
+<text x="10" y="66" class="row-name" text-anchor="start" style="font-size:14px">GSM8K</text>
+<text x="10" y="83" class="sub" text-anchor="start">1,319</text>
+<text x="180" y="66" class="num" text-anchor="end">54.81%</text>
+<text x="180" y="83" class="sub" text-anchor="end">723</text>
+<text x="273" y="66" class="num-best" text-anchor="end">66.41%</text>
+<text x="273" y="83" class="sub" text-anchor="end">876</text>
+<text x="374" y="66" class="gain" text-anchor="end" style="font-size:13px">+11.60 pp</text>
+<text x="374" y="83" class="gain" text-anchor="end" style="font-size:12px">+153</text>
+<text x="10" y="126" class="row-name" text-anchor="start" style="font-size:14px">MATH-500</text>
+<text x="10" y="143" class="sub" text-anchor="start">500</text>
+<text x="180" y="126" class="num" text-anchor="end">48.40%</text>
+<text x="180" y="143" class="sub" text-anchor="end">242</text>
+<text x="273" y="126" class="num-best" text-anchor="end">52.00%</text>
+<text x="273" y="143" class="sub" text-anchor="end">260</text>
+<text x="374" y="126" class="gain" text-anchor="end" style="font-size:13px">+3.60 pp</text>
+<text x="374" y="143" class="gain" text-anchor="end" style="font-size:12px">+18</text>
+<text x="10" y="192" class="total-name" text-anchor="start" style="font-size:14px">Total</text>
+<text x="10" y="209" class="sub" text-anchor="start">1,819</text>
+<text x="180" y="192" class="num" text-anchor="end">53.05%</text>
+<text x="180" y="209" class="sub" text-anchor="end">965</text>
+<text x="273" y="192" class="num-best" text-anchor="end">62.45%</text>
+<text x="273" y="209" class="sub" text-anchor="end">1,136</text>
+<text x="374" y="192" class="gain" text-anchor="end" style="font-size:13px">+9.40 pp</text>
+<text x="374" y="209" class="gain" text-anchor="end" style="font-size:12px">+171</text>
+</svg>

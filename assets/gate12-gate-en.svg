@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-labelledby="title"><title id="title">The same input supplies the candidate update and the gate fraction.</title>
+<style>
+svg {--paper:#f6f4ee;--ink:#222b35;--blue:#314f79;--rust:#b14921;--muted:#526173;--line:#c5c3b9;--gate:#fdf2eb;--side:#f1f4f7;--mid:#d8e5f4;--rule:#546a83;--ice:#faf9f4}
+@media (prefers-color-scheme:dark){svg {--paper:#161f2c;--ink:#f6f4ee;--blue:#a7c5e9;--rust:#ff9a6e;--muted:#b4c1d1;--line:#415165;--gate:#34251f;--side:#1c2838;--mid:#264569;--rule:#90a7c3;--ice:#1c2939}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+.serif,.math{font-family:Georgia,"Times New Roman","Songti SC","SimSun",serif}
+.math{font-style:italic}
+.outer,.shared {stroke:var(--rule);stroke-linejoin:round;fill:var(--side)}
+.shared {stroke:var(--blue);fill:var(--mid)}
+</style>
+<rect width="960" height="326" rx="8" fill="var(--paper)"/>
+<text x="125" y="75" text-anchor="middle" font-size="19" font-weight="650" fill="var(--blue)" class="" >Input to pass 1</text>
+<text x="125" y="109" text-anchor="middle" font-size="16" font-weight="500" fill="var(--ink)" class="" >1,024 values per token</text>
+<text x="125" y="140" text-anchor="middle" font-size="16" font-weight="500" fill="var(--muted)" class="" >Follow one value, 10</text>
+<path d="M224 102H247V53H280" fill="none" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M247 102V156H280" fill="none" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<circle cx="247" cy="102" r="3" fill="var(--blue)" stroke="var(--blue)" stroke-width="1.6"/>
+<path d="M276 53 H293" fill="none" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M300 53l-7 -3.5v7Z" fill="var(--blue)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M276 156 H293" fill="none" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M300 156l-7 -3.5v7Z" fill="var(--rust)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<g transform="translate(366 53) scale(0.55)">
+<path class="shared" stroke-width="2.636" d="M58.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M45.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M32.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M19.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M6.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M-7.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M-20.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M-33.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M-46.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M-59.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M-72.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+<path class="shared" stroke-width="2.636" d="M-85.0 -15.23l27 -27.54v58l-27 27.54Z"/>
+</g>
+<circle cx="366" cy="156" r="25" fill="var(--gate)" stroke="var(--rust)" stroke-width="1.8"/>
+<text x="365" y="164.0" text-anchor="middle" font-size="29.5" font-weight="400" fill="var(--rust)" class="math" >g</text>
+<text x="552" y="48" text-anchor="middle" font-size="17" font-weight="650" fill="var(--blue)" class="" >Layers 9–20 propose an update</text>
+<text x="552" y="76" text-anchor="middle" font-size="16" font-weight="500" fill="var(--muted)" class="" >Input 10, candidate 20</text>
+<text x="552" y="149" text-anchor="middle" font-size="17.5" font-weight="650" fill="var(--rust)" class="" >The gate sets the fraction</text>
+<text x="552" y="177" text-anchor="middle" font-size="16" font-weight="500" fill="var(--muted)" class="" >1,024 weights + 1 bias</text>
+<path d="M689 53 H735" fill="none" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M742 53l-7 -3.5v7Z" fill="var(--blue)" stroke="var(--blue)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<path d="M689 156 H735" fill="none" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" />
+<path d="M742 156l-7 -3.5v7Z" fill="var(--rust)" stroke="var(--rust)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<text x="835" y="51" text-anchor="middle" font-size="38" font-weight="600" fill="var(--blue)" class="serif" >+10</text>
+<text x="835" y="77" text-anchor="middle" font-size="16" font-weight="550" fill="var(--blue)" class="" >Proposed change</text>
+<text x="835" y="154" text-anchor="middle" font-size="38" font-weight="600" fill="var(--rust)" class="serif" >4%</text>
+<text x="835" y="180" text-anchor="middle" font-size="16" font-weight="550" fill="var(--rust)" class="" >Example fraction</text>
+<path d="M28 207H932" fill="none" stroke="var(--line)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+<text x="131" y="265" text-anchor="middle" font-size="41" font-weight="600" fill="var(--ink)" class="serif" >10</text>
+<text x="131" y="299" text-anchor="middle" font-size="16" font-weight="550" fill="var(--ink)" class="" >Input</text>
+<text x="358" y="265" text-anchor="middle" font-size="41" font-weight="600" fill="var(--blue)" class="serif" >10</text>
+<text x="358" y="299" text-anchor="middle" font-size="16" font-weight="550" fill="var(--blue)" class="" >Change</text>
+<text x="591" y="265" text-anchor="middle" font-size="41" font-weight="600" fill="var(--rust)" class="serif" >4%</text>
+<text x="591" y="299" text-anchor="middle" font-size="16" font-weight="550" fill="var(--rust)" class="" >Fraction</text>
+<text x="821" y="265" text-anchor="middle" font-size="41" font-weight="600" fill="var(--ink)" class="serif" >10.4</text>
+<text x="821" y="299" text-anchor="middle" font-size="16" font-weight="550" fill="var(--ink)" class="" >Input to pass 2</text>
+<text x="246" y="263" text-anchor="middle" font-size="32" font-weight="400" fill="var(--muted)" class="serif" >+</text>
+<text x="478" y="263" text-anchor="middle" font-size="32" font-weight="400" fill="var(--muted)" class="serif" >×</text>
+<text x="707" y="263" text-anchor="middle" font-size="32" font-weight="400" fill="var(--muted)" class="serif" >=</text>
+</svg>
